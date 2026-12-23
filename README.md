@@ -1,16 +1,50 @@
-## Hi there 👋
+# Olá, eu sou José Gabriel!
 
-<!--
-**JgabrielHolanda/JgabrielHolanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal
+da Paraíba (IFPB) – Campus Monteiro, com interesse em desenvolvimento
+Back-end e engenharia de software.
 
-Here are some ideas to get you started:
+Atualmente, estou aprofundando meus conhecimentos em Java e Programação
+Orientada a Objetos, desenvolvendo projetos acadêmicos e pessoais para
+aplicar os conceitos estudados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Busco minha primeira oportunidade de estágio em desenvolvimento de
+software.
+
+## Conhecimentos técnicos
+
+- Java
+- Lógica de programação
+- Programação Orientada a Objetos (POO)
+- Estruturas de controle e manipulação de arrays
+- Fundamentos de Python
+
+## Em desenvolvimento
+
+- Git e GitHub
+- Bancos de dados relacionais e SQL
+
+## Projetos
+
+### [FoodJava](https://github.com/JgabrielHolanda/FoodJava)
+Projeto acadêmico desenvolvido em Java, com aplicação de conceitos
+de programação orientada a objetos.
+
+### Controle de Empréstimos
+Aplicação acadêmica para gerenciamento de empréstimos de equipamentos
+de laboratório, utilizando Java, JavaFX, Maven e persistência em
+arquivos CSV.
+
+### Sistema de Gestão Clínica
+Projeto pessoal em desenvolvimento, voltado à gestão de consultas
+e processos administrativos de clínicas, com levantamento de
+requisitos e implementação assistida por inteligência artificial.
+
+## Formação acadêmica
+
+**Instituto Federal da Paraíba – Campus Monteiro**  
+Análise e Desenvolvimento de Sistemas | Conclusão prevista para 2028
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/josé-gabriel-da-silva-holanda-627b99456)
