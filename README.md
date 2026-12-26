@@ -24,7 +24,7 @@ Atualmente, busco minha primeira oportunidade de estágio em desenvolvimento de 
 
 Aplicação acadêmica desenvolvida em Java para gerenciamento de pedidos de restaurantes, com cadastro de usuários, gerenciamento de cardápios e acompanhamento de pedidos. Desenvolvida com apoio de inteligência artificial.
 
-**Controle de Empréstimos**
+**[Controle de Empréstimos](https://github.com/JgabrielHolanda/controle-emprestimos)**
 
 Projeto acadêmico voltado ao gerenciamento de empréstimos de equipamentos de laboratório.
 
