@@ -28,6 +28,10 @@ Aplicação acadêmica desenvolvida em Java para gerenciamento de pedidos de res
 
 Projeto acadêmico voltado ao gerenciamento de empréstimos de equipamentos de laboratório.
 
+**[Dijkstra — Caminho mínimo em grafos](https://github.com/JgabrielHolanda/dijkstra-java)**
+
+Projeto acadêmico em Java que calcula o caminho de menor custo entre dois vértices e exibe a rota no terminal e em uma interface gráfica Swing.
+
 **Sistema de Gestão Clínica**
 
 Projeto pessoal voltado ao levantamento de requisitos, definição de regras de negócio e prototipação de uma solução para gestão de clínicas, com implementação realizada por inteligência artificial.
