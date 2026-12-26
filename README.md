@@ -32,6 +32,10 @@ Projeto acadêmico voltado ao gerenciamento de empréstimos de equipamentos de l
 
 Projeto acadêmico em Java que calcula o caminho de menor custo entre dois vértices e exibe a rota no terminal e em uma interface gráfica Swing.
 
+**[Árvore de decisão com Weka](https://github.com/JgabrielHolanda/arvore-decisao-weka)**
+
+Projeto acadêmico em Java que usa o algoritmo J48 para classificar condições do tempo e avalia o modelo com dez exemplos.
+
 **Sistema de Gestão Clínica**
 
 Projeto pessoal voltado ao levantamento de requisitos, definição de regras de negócio e prototipação de uma solução para gestão de clínicas, com implementação realizada por inteligência artificial.
