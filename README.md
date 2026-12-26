@@ -1,50 +1,42 @@
-# Olá, eu sou José Gabriel!
+# Olá, sou Gabriel Holanda!
 
-Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal
-da Paraíba (IFPB) – Campus Monteiro, com interesse em desenvolvimento
-Back-end e engenharia de software.
+Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal da Paraíba (IFPB) – Campus Monteiro, com interesse em desenvolvimento Back-end utilizando Java.
 
-Atualmente, estou aprofundando meus conhecimentos em Java e Programação
-Orientada a Objetos, desenvolvendo projetos acadêmicos e pessoais para
-aplicar os conceitos estudados.
-
-Busco minha primeira oportunidade de estágio em desenvolvimento de
-software.
+Atualmente, busco minha primeira oportunidade de estágio em desenvolvimento de software.
 
 ## Conhecimentos técnicos
 
 - Java
+- Programação Orientada a Objetos
 - Lógica de programação
-- Programação Orientada a Objetos (POO)
-- Estruturas de controle e manipulação de arrays
-- Fundamentos de Python
+- Algoritmos
+- Fundamentos de Git e GitHub
 
-## Em desenvolvimento
+## Atualmente estudando
 
-- Git e GitHub
+- Aprofundamento em Java e POO
+- Versionamento de código com Git
 - Bancos de dados relacionais e SQL
 
 ## Projetos
 
-### [FoodJava](https://github.com/JgabrielHolanda/FoodJava)
-Projeto acadêmico desenvolvido em Java, com aplicação de conceitos
-de programação orientada a objetos.
+**[FoodJava — Sistema de gerenciamento de pedidos](https://github.com/JgabrielHolanda/FoodJava)**
 
-### Controle de Empréstimos
-Aplicação acadêmica para gerenciamento de empréstimos de equipamentos
-de laboratório, utilizando Java, JavaFX, Maven e persistência em
-arquivos CSV.
+Aplicação acadêmica desenvolvida em Java para gerenciamento de pedidos de restaurantes, com cadastro de usuários, gerenciamento de cardápios e acompanhamento de pedidos. Desenvolvida com apoio de inteligência artificial.
 
-### Sistema de Gestão Clínica
-Projeto pessoal em desenvolvimento, voltado à gestão de consultas
-e processos administrativos de clínicas, com levantamento de
-requisitos e implementação assistida por inteligência artificial.
+**Controle de Empréstimos**
+
+Projeto acadêmico voltado ao gerenciamento de empréstimos de equipamentos de laboratório.
+
+**Sistema de Gestão Clínica**
+
+Projeto pessoal voltado ao levantamento de requisitos, definição de regras de negócio e prototipação de uma solução para gestão de clínicas, com implementação realizada por inteligência artificial.
 
 ## Formação acadêmica
 
-**Instituto Federal da Paraíba – Campus Monteiro**  
-Análise e Desenvolvimento de Sistemas | Conclusão prevista para 2028
+**Instituto Federal da Paraíba — Campus Monteiro**  
+Análise e Desenvolvimento de Sistemas | Conclusão prevista para 2028.
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/josé-gabriel-da-silva-holanda-627b99456)
+[LinkedIn — José Gabriel da Silva Holanda](https://www.linkedin.com/in/jos%C3%A9-gabriel-da-silva-holanda-627b99456/)
